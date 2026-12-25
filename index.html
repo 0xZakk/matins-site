@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matins — Morning pages for Mac</title>
+  <meta name="description" content="A Mac app built for daily morning pages. Clear out the surface noise, and get three on-device questions whenever you hit a wall." />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="nav">
+      <a class="brand" href="#">
+        <img src="assets/matins-icon.png" alt="Matins icon" />
+        <span>Matins</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" data-checkout href="#pricing">Buy — $29</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img class="hero-icon" src="assets/matins-icon.png" alt="Matins macOS app icon" />
+        <h1>Write your morning pages all the way through.</h1>
+        <p class="hero-sub">
+          The good stuff starts after the surface noise runs out, and most people stop right before they get there. Matins is a Mac app for daily morning pages, with an on-device model that offers three questions whenever you hit a wall.
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" data-checkout href="#pricing">
+            <span>Buy Matins — $29</span>
+          </a>
+          <a class="btn-secondary" href="#preview">Preview the editor</a>
+        </div>
+        <div class="hero-meta">Pay once · Apple Silicon · macOS 15 Sequoia or later</div>
+      </section>
+
+      <section id="preview" class="preview-wrap" aria-label="Interactive Matins preview">
+        <div class="preview-controls">
+          <button class="chip-btn active" id="toggle-focus" type="button">Focus Mode</button>
+          <button class="chip-btn" id="toggle-theme" type="button">Dark</button>
+          <button class="chip-btn" id="reset-demo" type="button" hidden>Reset</button>
+        </div>
+
+        <div class="mac-window focus-on" id="demo-window">
+          <div class="mac-titlebar">
+            <div class="traffic-lights" aria-hidden="true">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <div class="mac-date">WEDNESDAY, DECEMBER 23</div>
+            <div style="width: 47px;"></div>
+          </div>
+
+          <div class="mac-body">
+            <p class="doc-p dimmed" id="first-para">
+              Coffee is still too hot. My brain is already jumping ahead to everything I put off yesterday, and I haven't even opened my laptop yet. Every morning feels like I'm waking up two hours behind.
+            </p>
+            <p class="doc-p" id="active-para">
+              I keep telling myself I just need one quiet weekend to catch up, and then I'll actually feel relaxed. Except I had a free Saturday two weeks ago and spent the whole afternoon restless and looking for something to fix.<span class="caret" aria-hidden="true"></span>
+            </p>
+
+            <div id="committed-area"></div>
+
+            <div class="companion-box" id="companion-box">
+              <button class="prompt-item" type="button"
+                data-q="What do you feel physically when there's nothing left to fix?"
+                data-a="Honestly, a weird tightness in my chest. Being busy feels easier than sitting still with whatever is under there.">
+                <span class="keycap">⌥1</span>
+                <span>What do you feel physically when there's nothing left to fix?</span>
+              </button>
+              <button class="prompt-item" type="button"
+                data-q="How are you deciding that you're already behind before the day has started?"
+                data-a="I don't even have a real list yet. It's just a habit, like waking up with my foot already on the gas.">
+                <span class="keycap">⌥2</span>
+                <span>How are you deciding that you're already behind before the day has started?</span>
+              </button>
+              <button class="prompt-item" type="button"
+                data-q="What are you getting out of staying a little bit behind?"
+                data-a="If I'm always catching up, I never have to stop and ask whether I actually want to be doing half of this.">
+                <span class="keycap">⌥3</span>
+                <span>What are you getting out of staying a little bit behind?</span>
+              </button>
+              <div class="prompt-caption">Click any question above to see it drop onto the page. In Matins, press ⌥1–3 or keep typing to dismiss.</div>
+            </div>
+          </div>
+
+          <div class="mac-status">
+            <span id="demo-wordcount">75 / 750 words · 03:18</span>
+            <span>Local MLX · Offline</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="section-header">
+          <div class="section-label">What's inside</div>
+          <h2>Built around what makes morning pages work.</h2>
+          <p>The first ten minutes are usually grocery lists, petty grievances, and half-baked plans. Matins keeps you moving past that layer without stopping to edit or judge it.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-kicker">Keep moving</div>
+            <h3>Outrun your inner critic</h3>
+            <p>Focus Mode (<code>⌘D</code>) dims everything outside your current paragraph or sentence, and Typewriter Scroll (<code>⌘T</code>) keeps your active line centered. When you stop editing what you just wrote, your censor gets bored and the real thoughts start showing up.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-kicker">Get unstuck</div>
+            <h3>Questions when you stall</h3>
+            <p>Pause for ten seconds and Matins reads your last paragraph, then puts three questions right under your cursor based on what you just wrote. Press <code>⌥1–3</code> to pull one onto the page, or keep typing and they disappear.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-kicker">Daily habit</div>
+            <h3>A fresh page every morning</h3>
+            <p>Each day starts on a blank 750-word page with a quiet timer that pauses when you do. Past entries open read-only at full contrast, and every day saves as a plain Markdown file (<code>2026-12-23.md</code>) in whatever folder you choose.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="privacy" class="section">
+        <div class="privacy-box">
+          <div>
+            <div class="section-label">Privacy</div>
+            <h3>macOS won't even let it connect to the internet.</h3>
+            <p>
+              The prompt model runs locally on Apple Silicon through Apple's MLX framework. Because the signed app runs inside the macOS App Sandbox <strong>without the outgoing network entitlement</strong>, the operating system itself refuses any socket connection.
+            </p>
+          </div>
+          <pre class="entitlement-code"><code><span class="muted">&lt;!-- Matins.entitlements --&gt;</span>
+&lt;key&gt;<span class="good">com.apple.security.app-sandbox</span>&lt;/key&gt;
+&lt;true/&gt;
+&lt;key&gt;<span class="good">com.apple.security.files.user-selected.read-write</span>&lt;/key&gt;
+&lt;true/&gt;
+&lt;key&gt;<span class="good">com.apple.security.files.bookmarks.app-scope</span>&lt;/key&gt;
+&lt;true/&gt;
+<span class="muted">&lt;!-- com.apple.security.network.client: omitted --&gt;</span></code></pre>
+        </div>
+      </section>
+
+      <section id="pricing" class="section">
+        <div class="pricing-card">
+          <div class="section-label">Pricing</div>
+          <div class="price-row">
+            <span class="price">$29</span>
+            <span class="price-note">one-time</span>
+          </div>
+          <p style="margin: 0; color: var(--ink-secondary); font-size: 15px;">
+            Includes the signed Mac app and the offline 4-bit MLX model.
+          </p>
+
+          <ul class="pricing-list">
+            <li>All Matins 1.x updates included</li>
+            <li>Install on every personal Mac you own</li>
+            <li>Works offline forever, with no license-server checks</li>
+            <li>14-day refund if the habit doesn't stick</li>
+          </ul>
+
+          <a class="btn-primary" id="buy-button" data-checkout href="https://lemonsqueezy.com" style="width: 100%; justify-content: center;">
+            Buy Matins — $29
+          </a>
+          <div class="hero-meta" style="margin-top: 12px;">Signed &amp; notarized .dmg · Instant download</div>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="section-header">
+          <div class="section-label">FAQ</div>
+          <h2>Common questions</h2>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-item">
+            <h4>How is the local model delivered if the app has no network access?</h4>
+            <p>You download the 4-bit MLX weights folder alongside the <code>.dmg</code> and point Matins at it once in Settings. It takes about 2 GB on disk, uses ~2.5 GB of unified memory while active (fine on an 8 GB M1), and unloads automatically after 15 minutes of idle time.</p>
+          </div>
+          <div class="faq-item">
+            <h4>Can I turn the questions off?</h4>
+            <p>Yes. Press <code>⌘⇧K</code> or switch them off in Settings. You can also leave automatic prompts off and summon three questions on demand with <code>⌥Space</code>.</p>
+          </div>
+          <div class="faq-item">
+            <h4>Is there an iPhone or iPad app?</h4>
+            <p>Matins is Mac-only for now. If you keep your journal folder in iCloud Drive or an Obsidian vault, your daily <code>.md</code> files are already readable from your phone.</p>
+          </div>
+          <div class="faq-item">
+            <h4>Will the questions get repetitive after a few weeks?</h4>
+            <p>Each set is generated from the paragraph you just wrote, and Matins tracks questions you have already seen so it avoids recycling the same phrasing. If a set misses the mark, press <code>⌥R</code> for three new ones.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="brand">
+        <img src="assets/matins-icon.png" alt="" style="width: 22px; height: 22px;" />
+        <span>Matins</span>
+      </div>
+      <div>Built for Mac · Questions? <a href="mailto:hello@matins.app" style="text-decoration: underline;">hello@matins.app</a></div>
+    </footer>
+  </div>
+
+  <script>
+    // Replace with your live Lemon Squeezy or Gumroad checkout link before deploying:
+    const CHECKOUT_URL = "";
+    if (CHECKOUT_URL) {
+      document.querySelectorAll("[data-checkout]").forEach((el) => {
+        el.setAttribute("href", CHECKOUT_URL);
+        el.setAttribute("target", "_blank");
+        el.setAttribute("rel", "noopener noreferrer");
+      });
+    }
+
+    const demoWindow = document.getElementById("demo-window");
+    const focusBtn = document.getElementById("toggle-focus");
+    const themeBtn = document.getElementById("toggle-theme");
+    const resetBtn = document.getElementById("reset-demo");
+    const companionBox = document.getElementById("companion-box");
+    const committedArea = document.getElementById("committed-area");
+    const firstPara = document.getElementById("first-para");
+    const activePara = document.getElementById("active-para");
+    const demoWordCount = document.getElementById("demo-wordcount");
+
+    const countWords = (str) => str.trim().split(/\s+/).filter(Boolean).length;
+    const baseText = activePara.textContent.trim();
+    const baseWords = countWords(firstPara.textContent) + countWords(baseText);
+    demoWordCount.textContent = `${baseWords} / 750 words · 03:18`;
+
+    focusBtn.addEventListener("click", () => {
+      const on = demoWindow.classList.toggle("focus-on");
+      focusBtn.classList.toggle("active", on);
+    });
+
+    themeBtn.addEventListener("click", () => {
+      const dark = demoWindow.classList.toggle("dark");
+      themeBtn.classList.toggle("active", dark);
+      themeBtn.textContent = dark ? "Light" : "Dark";
+    });
+
+    document.querySelectorAll(".prompt-item").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const q = btn.getAttribute("data-q");
+        const a = btn.getAttribute("data-a");
+        activePara.classList.add("dimmed");
+        activePara.textContent = baseText;
+        committedArea.innerHTML =
+          `<p class="committed-q">${q}</p>` +
+          `<p class="doc-p">${a}<span class="caret" aria-hidden="true"></span></p>`;
+        companionBox.style.display = "none";
+        resetBtn.hidden = false;
+        const total = baseWords + countWords(q) + countWords(a);
+        demoWordCount.textContent = `${total} / 750 words · 03:42`;
+      });
+    });
+
+    resetBtn.addEventListener("click", () => {
+      activePara.classList.remove("dimmed");
+      activePara.innerHTML = `${baseText}<span class="caret" aria-hidden="true"></span>`;
+      committedArea.innerHTML = "";
+      companionBox.style.display = "";
+      resetBtn.hidden = true;
+      demoWordCount.textContent = `${baseWords} / 750 words · 03:18`;
+    });
+  </script>
+</body>
+</html>
